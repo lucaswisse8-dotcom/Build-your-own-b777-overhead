@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "indicator")(type "KiCad")(uri "${KIPRJMOD}/indicator.pretty")(options "")(descr "Indicator lamp footprints"))
+)

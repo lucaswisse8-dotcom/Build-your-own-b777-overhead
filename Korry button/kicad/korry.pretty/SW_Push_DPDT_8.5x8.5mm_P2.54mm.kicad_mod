@@ -1,0 +1,147 @@
+(footprint "SW_Push_DPDT_8.5x8.5mm_P2.54mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Push button 8.5x8.5 mm, 6 pins, 2 rows of 3, pitch 2.5 mm, row spacing 5.5 mm, plunger 14.3 mm high (dimensions from drawing of the purchased switch)")
+	(tags "push switch DPDT 8.5mm")
+	(property "Reference" "REF**"
+		(at 0 -5.6 0)
+		(layer "F.SilkS")
+		(uuid "4db4e40f-cdca-4f6b-85f2-8d0f58d2ab2a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push_DPDT_8.5x8.5mm"
+		(at 0 5.6 0)
+		(layer "F.Fab")
+		(uuid "d5d28792-21f4-4330-8dc7-6eec09c392b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c9c5957-e281-4e7e-8824-91e4b9ec33f6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2d664d8-1d91-4f0e-bebf-418549c3fbf7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.37 -4.37)
+		(end 4.37 4.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "67b0fa0a-4199-4b6f-9fff-83430bc9dda8")
+	)
+	(fp_rect
+		(start -4.5 -4.5)
+		(end 4.5 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "54e1d008-dc5f-4344-8aaf-089f75f3b63b")
+	)
+	(fp_rect
+		(start -4.25 -4.25)
+		(end 4.25 4.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1533b88a-ccd8-430b-b67e-b9a71e745dd0")
+	)
+	(pad "1" thru_hole rect
+		(at -2.5 -2.75)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dbe0d3b3-1a40-4979-a8d7-0084238f5181")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -2.75)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a4dff256-0860-4fdf-bde6-4fde654b0708")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 -2.75)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "60bba989-e344-47dc-827c-8da2f805fb41")
+	)
+	(pad "4" thru_hole circle
+		(at -2.5 2.75)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "546a85cc-4c55-4654-9c9f-4720568ddbe8")
+	)
+	(pad "5" thru_hole circle
+		(at 0 2.75)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a68b36d8-6da0-436a-b939-b27abf74d3c0")
+	)
+	(pad "6" thru_hole circle
+		(at 2.5 2.75)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "10b50f83-466c-489a-8d57-0362228f74df")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/korry.3dshapes/SW_Push_DPDT_8.5x8.5mm_P2.54mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
